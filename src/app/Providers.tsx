@@ -1,42 +1,34 @@
-// src/app/Providers.tsx
-
-import type { ReactNode } from 'react';
-import { Toaster } from 'react-hot-toast';
+import type { ReactNode } from 'react'
+import { Toaster } from 'react-hot-toast'
+import  CookieBanner  from '@/features/cookies/components/CookieBanner'
+import { TOAST_DURATION, ERROR_TOAST_DURATION } from '@/utils' 
 
 interface ProvidersProps {
-  children: ReactNode;
+  children: ReactNode
 }
 
-/**
- * App-level providers wrapper
- * Wraps the entire app with necessary context providers
- */
-export default function Providers({ children }: ProvidersProps) {
+const Providers = ({ children }: ProvidersProps) => {
   return (
     <>
-      {/* React Hot Toast notifications */}
       <Toaster
-        position="top-right"
+        position="top-center"
         reverseOrder={false}
         gutter={8}
         toastOptions={{
-          // Default options
-          duration: 3000,
+          duration: TOAST_DURATION, 
           style: {
             background: '#363636',
             color: '#fff',
           },
-          // Success
           success: {
-            duration: 3000,
+            duration: TOAST_DURATION,
             iconTheme: {
               primary: '#10B981',
               secondary: '#fff',
             },
           },
-          // Error
           error: {
-            duration: 5000,
+            duration: ERROR_TOAST_DURATION,
             iconTheme: {
               primary: '#EF4444',
               secondary: '#fff',
@@ -44,13 +36,11 @@ export default function Providers({ children }: ProvidersProps) {
           },
         }}
       />
-      
-      {/* Future providers will go here */}
-      {/* <AuthProvider> */}
-      {/* <CartProvider> */}
-      {/* <ThemeProvider> */}
-      
+
+      <CookieBanner />
       {children}
     </>
-  );
+  )
 }
+
+export default Providers

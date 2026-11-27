@@ -36,6 +36,9 @@ const parseBool = (value: string): boolean => {
   return value === 'true' || value === '1';
 };
 
+const parseAppEnv = (value: string): EnvConfig['appEnv'] =>
+  value === 'staging' || value === 'production' ? value : 'development'
+
 /**
  * Centralized environment configuration
  */
@@ -46,7 +49,7 @@ export const env: EnvConfig = {
 
   // App Configuration
   appName: getEnvVar('VITE_APP_NAME', 'Fallible Shop'),
-  appEnv: getEnvVar('VITE_APP_ENV', 'development') as EnvConfig['appEnv'],
+  appEnv: parseAppEnv(getEnvVar('VITE_APP_ENV', 'development')),
   isDevelopment: getEnvVar('VITE_APP_ENV', 'development') === 'development',
   isProduction: getEnvVar('VITE_APP_ENV', 'development') === 'production',
 

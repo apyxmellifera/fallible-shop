@@ -1,15 +1,17 @@
 // src/app/App.tsx
 
-import Providers from './Providers';
-import Router from './Router';
+import { AppRouter } from '@/routes'
+import Providers from './Providers'
+import { ThemeProvider } from './ThemeProvider'
 
-/**
- * Root App component
- */
-export default function App() {
+function App() {
   return (
     <Providers>
-      <Router />
+      <ThemeProvider> 
+          <AppRouter />
+      </ThemeProvider>
     </Providers>
-  );
+  )
 }
+
+export default App

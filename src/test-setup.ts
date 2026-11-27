@@ -1,5 +1,5 @@
 import { env } from '@/config/env';
-import { ROUTES } from '@/config/routes';
+import { ROUTES } from '@/routes/constants';
 import { API_ENDPOINTS } from '@/config/apiEndpoints';
 import apiClient from '@/lib/api/client';
 

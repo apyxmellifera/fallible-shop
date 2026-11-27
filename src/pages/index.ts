@@ -1,4 +1,22 @@
-// src/pages/index.ts
-
-export { default as HomePage } from './HomePage';
-export { default as NotFoundPage } from './NotFoundPage';
+export { default as HomePage } from './HomePage'
+export { default as NotFoundPage } from './NotFoundPage'
+export { default as ShopPage } from './ShopPage'
+export { default as ProductDetailsPage } from './ProductDetailsPage'
+export { default as CartPage } from './CartPage'
+export { default as CategorySubcategoryPage } from './CategorySubcategoryPage'
+export { default as CheckoutPage } from './CheckoutPage'
+export { default as OrderConfirmationPage } from './OrderConfirmationPage'
+export { default as LoginPage } from './LoginPage'
+export { default as SignupPage } from './SignupPage'
+export { default as ProfilePage } from './ProfilePage'
+export { default as WishlistPage } from './WishlistPage'
+export { default as OrdersPage } from './OrdersPage'
+export { default as ForgotPasswordPage } from './ForgotPasswordPage'
+export { default as ResetPasswordPage } from './ResetPasswordPage'
+export { default as AdminLogin } from './admin/AdminLogin'
+export { default as AdminDashboard } from './admin/AdminDashboard'
+export { default as AdminOrdersPage } from './admin/AdminOrdersPage'
+export { default as AdminProductsPage } from './admin/AdminProductsPage'
+export { default as AdminCustomersPage } from './admin/AdminCustomersPage'
+export { default as AdminAnalyticsPage } from './admin/AdminAnalyticsPage'
+export { default as AdminSettingsPage } from './admin/AdminSettingsPage'

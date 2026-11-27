@@ -1,15 +1,12 @@
-// src/pages/HomePage.tsx
+import { Link } from 'react-router-dom'
+import { ROUTES } from '@/routes/constants'
 
-import { Link } from 'react-router-dom';
-import { ROUTES } from '@/config/routes';
-
-export default function HomePage() {
+const HomePage = () => {
   return (
     <div className="min-h-screen bg-linear-to-br from-blue-50 to-indigo-100">
       <div className="container-custom py-16">
         <div className="text-center">
-          {/* Logo/Brand */}
-          <h1 className="text-6xl font-bold text-gray-900 mb-4">
+          <h1 className=" text-4xl sm:text-6xl font-bold text-gray-900 mb-4">
             🛒 Fallible Shop
           </h1>
           
@@ -18,7 +15,6 @@ export default function HomePage() {
             manual testing, security concepts, and quality assurance.
           </p>
           
-          {/* CTA Buttons */}
           <div className="flex gap-4 justify-center mb-16">
             <Link to={ROUTES.SHOP} className="btn-primary btn-lg">
               Start Shopping
@@ -55,7 +51,6 @@ export default function HomePage() {
             </div>
           </div>
           
-          {/* Status Badge */}
           <div className="mt-12">
             <span className="badge-warning">
               ⚠️ Educational purposes only - Not for production use
@@ -64,5 +59,7 @@ export default function HomePage() {
         </div>
       </div>
     </div>
-  );
+  )
 }
+
+export default HomePage

@@ -58,26 +58,9 @@ export const STORAGE_KEYS = {
   WISHLIST: 'wishlist_items',
   RECENT_SEARCHES: 'recent_searches',
   THEME: 'app_theme',
+  ORDERS: 'orders',
 } as const;
 
-// Order Status
-export const ORDER_STATUS = {
-  PENDING: 'pending',
-  PROCESSING: 'processing',
-  SHIPPED: 'shipped',
-  DELIVERED: 'delivered',
-  CANCELLED: 'cancelled',
-  REFUNDED: 'refunded',
-} as const;
-
-// Payment Methods
-export const PAYMENT_METHODS = {
-  CREDIT_CARD: 'credit_card',
-  PAYPAL: 'paypal',
-  STRIPE: 'stripe',
-  BANK_TRANSFER: 'bank_transfer',
-  CASH_ON_DELIVERY: 'cod',
-} as const;
 
 // User Roles
 export const USER_ROLES = {

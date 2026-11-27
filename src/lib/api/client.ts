@@ -138,7 +138,7 @@ export default apiClient;
 /**
  * Helper type for Laravel API responses
  */
-export interface LaravelApiResponse<T = any> {
+export interface LaravelApiResponse<T = unknown> {
   data: T;
   message?: string;
   success?: boolean;
