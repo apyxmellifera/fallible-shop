@@ -6,8 +6,8 @@ export default mergeConfig(
   defineConfig({
     test: {
       environment: 'jsdom',
-      setupFiles: ['./src/tests/unit/setup.ts'],
-      include: ['src/**/*.test.{ts,tsx}', 'src/tests/unit/**/*.test.{ts,tsx}'],
+      setupFiles: ['./src/test/setup.ts'],
+      include: ['src/**/*.test.{ts,tsx}'],
       css: false,
     },
   })

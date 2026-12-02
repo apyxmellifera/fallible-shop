@@ -5,7 +5,7 @@ import {
   getOrderById,
   cancelOrder,
   canCancelOrder,
-} from '@/features/orders'
+} from './orderService'
 import type { CartItem } from '@/features/cart/types/cart.types'
 import type { Product } from '@/features/products/types'
 import type { Order, OrderAddress } from '@/features/orders'
