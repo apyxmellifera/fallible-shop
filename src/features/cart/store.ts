@@ -18,7 +18,11 @@ interface CartStore extends Cart {
 }
 
 
-const calculateCart = (items: CartItem[], couponCode?: string) => {
+export const calculateCart = (items: CartItem[], couponCode?: string) => {
+  if (items.length === 0) {
+    return { itemCount: 0, subtotal: 0, tax: 0, shipping: 0, discount: 0, total: 0 }
+  }
+
   // Step 1: Calculate subtotal
   const subtotal = items.reduce((sum, item) => sum + item.subtotal, 0)
   
